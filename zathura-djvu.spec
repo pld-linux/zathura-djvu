@@ -4,12 +4,12 @@
 Summary:	DjVu support for zathura
 Summary(pl.UTF-8):	Obsługa DjVu dla zathury
 Name:		zathura-djvu
-Version:	2026.07.18
+Version:	2026.12.22
 Release:	1
 License:	BSD-like
 Group:		Applications/Publishing
 Source0:	https://pwmt.org/projects/zathura-djvu/download/%{name}-%{version}.tar.xz
-# Source0-md5:	52b845d0d19a43b9f447bd0bde49f7d9
+# Source0-md5:	f2897cf25bcc2f6f846c7d27546fe63e
 URL:		https://pwmt.org/projects/zathura-djvu/
 BuildRequires:	cairo-devel
 BuildRequires:	djvulibre-devel
@@ -22,10 +22,10 @@ BuildRequires:	pkgconfig
 BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
-BuildRequires:	zathura-devel >= 2026.07.18
+BuildRequires:	zathura-devel >= 2026.12.22
 Requires(post,postun):	desktop-file-utils
 Requires:	girara >= 2026.02.03
-Requires:	zathura >= 2026.07.18
+Requires:	zathura >= 2026.12.22
 Requires:	zathura(plugin-abi) = %_zathura_abi_ver
 Requires:	zathura(plugin-api) = %_zathura_api_ver
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
